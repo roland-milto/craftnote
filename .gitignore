@@ -1,0 +1,7 @@
+# Author: Roland Milto | Version: 0.1.0 | README.md#project-files
+# Local dependencies, generated builds, IDE settings, credentials and package archives.
+node_modules/
+dist/
+.idea/
+.env*
+*.tgz
